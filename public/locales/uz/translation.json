@@ -1,0 +1,45 @@
+{
+  "header": {
+    "name": "Mening Saytim",
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "product": "Mahsulotlar",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "h1": "Xush kelibsiz",
+    "p": "Siz uchun eng yaxshi mahsulotlar va xizmatlarni taklif qilamiz. Hozirroq bilib oling!",
+    "button": {
+      "button1": "Mahsulotlarni ko'rish",
+      "button2": "Biz bilan bog'lanish"
+    }
+  },
+  "product": {
+    "item1": "Mahsulot 1",
+    "desc1": "Mahsulot 1 tavsifi",
+    "item2": "Mahsulot 2",
+    "desc2": "Mahsulot 2 tavsifi",
+    "item3": "Mahsulot 3",
+    "desc3": "Mahsulot 3 tavsifi",
+    "item4": "Mahsulot 4",
+    "desc4": "Mahsulot 4 tavsifi",
+    "item5": "Mahsulot 5",
+    "desc5": "Mahsulot 5 tavsifi",
+    "item6": "Mahsulot 6",
+    "desc6": "Mahsulot 6 tavsifi"
+  },
+  "about": {
+    "title": "Biz haqimizda",
+    "desc": "Biz — mijozlarimiz uchun eng yaxshi mahsulotlar va xizmatlarni yaratishga intilayotgan mutaxassislar jamoasimiz. Bizning missiyamiz — har bir loyihada sifat, innovatsiya va qulaylikni ta’minlash.",
+    "desc2": "Bizning qadriyatlarimiz: halollik, mas'uliyat va tafsilotlarga e’tibor. Biz muvaffaqiyatli biznes ishonch va uzoq muddatli munosabatlar asosida quriladi deb hisoblaymiz."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "desc": "Biz bilan bog'laning, biz barcha savollaringizga javob beramiz."
+  },
+  "footer": {
+    "nmadur": "Barcha huquqlar himoyalangan.",
+    "politic": "Maxfiylik siyosati",
+    "FAQ": "Foydalanish shartlari"
+  }
+}

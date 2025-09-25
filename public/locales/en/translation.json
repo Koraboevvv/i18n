@@ -1,0 +1,45 @@
+{
+  "header": {
+    "name": "My Website",
+    "home": "Home",
+    "about": "About Us",
+    "product": "Products",
+    "contact": "Contact"
+  },
+  "hero": {
+    "h1": "Welcome to",
+    "p": "We offer the best products and services for you. Learn more now!",
+    "button": {
+      "button1": "View Products",
+      "button2": "Contact Us"
+    }
+  },
+  "product": {
+    "item1": "Product 1",
+    "desc1": "Description of Product 1",
+    "item2": "Product 2",
+    "desc2": "Description of Product 2",
+    "item3": "Product 3",
+    "desc3": "Description of Product 3",
+    "item4": "Product 4",
+    "desc4": "Description of Product 4",
+    "item5": "Product 5",
+    "desc5": "Description of Product 5",
+    "item6": "Product 6",
+    "desc6": "Description of Product 6"
+  },
+  "about": {
+    "title": "About Us",
+    "desc": "We are a team of professionals striving to create the best products and services for our clients. Our mission is to ensure quality, innovation, and comfort in every project.",
+    "desc2": "Our values: honesty, responsibility, and attention to detail. We believe that successful business is built on trust and long-term relationships with clients."
+  },
+  "contact": {
+    "title": "Contact",
+    "desc": "Get in touch with us, and we will answer all your questions."
+  },
+  "footer": {
+    "nmadur": "All rights reserved.",
+    "politic": "Privacy Policy",
+    "FAQ": "Terms of Service"
+  }
+}
